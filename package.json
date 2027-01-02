@@ -68,11 +68,11 @@
     "pdfkit": "0.21.0",
     "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.21.0",
+    "@anthropic-ai/sdk": "1.25.0",
     "chalk": "6.0.1",
     "chokidar": "6.0.1",
     "commander": "15.1.0",
@@ -82,7 +82,7 @@
     "heic-convert": "2.1.0",
     "inquirer": "14.2.5",
     "mammoth": "1.13.1",
-    "openai": "7.74.1",
+    "openai": "7.82.1",
     "ora": "10.0.0",
     "pdfjs-dist": "6.4.299"
   },
